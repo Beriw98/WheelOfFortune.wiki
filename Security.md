@@ -21,7 +21,7 @@ pusty
 
 ## Response: 
 
-Do przemyślenia
+pusty
 
 # /logout
 
