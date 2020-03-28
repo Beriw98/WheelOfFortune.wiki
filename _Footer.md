@@ -1,4 +1,4 @@
-# /register
+# POST /register
 
 ## Request:
 ```json
