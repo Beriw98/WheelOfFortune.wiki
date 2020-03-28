@@ -15,7 +15,8 @@
 
 **error**: wiadomość z powodem błędu
 
-# GET/users/{id}  /jako id np. username
+# GET/users/{id}  
+(jako id np. username)
 
 ## Request:
 ```json
@@ -36,7 +37,8 @@
 
 **error**: ?
 
-# PUT/users/{id}  /jako id np. username
+# PUT/users/{id}  
+(jako id np. username)
 
 ## Request:
 ```json
