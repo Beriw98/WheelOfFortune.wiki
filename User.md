@@ -26,10 +26,11 @@ pusty
 
 # PUT/updateUser  
 
+Jakie pola chcemy dać do edytowania? 
+
 ## Request:
 ```json
 {
-"username": "",
 "email": "",
 "password": ""
 }
