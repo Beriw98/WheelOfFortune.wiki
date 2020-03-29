@@ -22,11 +22,9 @@
 # GET/getUser
 
 ## Request:
-```json
-{
-"username": ""
-}
-```
+
+pusty
+
 ## Response: 
 
 
