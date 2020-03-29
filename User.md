@@ -1,3 +1,5 @@
+***Gdy użytkownik nie jest zalogowany zwracany jest komunikat "Auth required"***
+
 # GET/getUser
 
 ## Request:
