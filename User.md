@@ -1,24 +1,3 @@
-# POST /register
-
-## Request:
-```json
-{
-"username": "",
-"email": "",
-"password": "",
-}
-```
-## Response: 
-```json
-{
-"data": "",
-"error": ""
-}
-```
-**success**: true
-
-**error**: wiadomość z powodem błędu
-
 # GET/getUser
 
 ## Request:
