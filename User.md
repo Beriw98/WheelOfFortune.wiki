@@ -39,6 +39,7 @@ pusty
 }
 ```
 **success**: dane użytkownika
+
 **error**: ?
 
 # PUT/updateUser  
