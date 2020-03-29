@@ -33,7 +33,8 @@ pusty
 "data": {
    "id": "",
    "username": "",
-   "email": ""
+   "email": "",
+   "roles": []
 },
 "error" : ""
 }
