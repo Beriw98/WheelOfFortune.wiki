@@ -1,4 +1,4 @@
-# /login
+# POST/login
 
 ## Request:
 ```json
@@ -13,7 +13,7 @@
 
 **błąd**: wiadomość z powodem błędu
 
-# /loginGuest
+# POST/loginGuest
 
 ## Request: 
 
@@ -23,7 +23,7 @@ pusty
 
 pusty
 
-# /logout
+# GET/logout
 
 ## Request:
 
@@ -32,3 +32,24 @@ pusty
 ## Response:
 
 pusty
+
+# POST /register
+
+## Request:
+```json
+{
+"username": "",
+"email": "",
+"password": "",
+}
+```
+## Response: 
+```json
+{
+"data": "",
+"error": ""
+}
+```
+**success**: true
+
+**error**: wiadomość z powodem błędu
