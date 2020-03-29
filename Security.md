@@ -1,4 +1,4 @@
-# POST/login
+# POST /login
 
 ## Request:
 ```json
@@ -13,7 +13,7 @@
 
 **błąd**: wiadomość z powodem błędu
 
-# POST/loginGuest
+# POST /loginGuest
 
 ## Request: 
 
@@ -23,7 +23,7 @@ pusty
 
 pusty
 
-# GET/logout
+# POST /logout
 
 ## Request:
 
