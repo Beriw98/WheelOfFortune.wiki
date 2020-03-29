@@ -1,1 +1,1 @@
- 
+ Maciek Bartosik & Michał Wiczk
