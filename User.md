@@ -31,7 +31,7 @@ pusty
 ```json
 {
 "data": {
-   "id": ""
+   "id": "",
    "username": "",
    "email": ""
 },
