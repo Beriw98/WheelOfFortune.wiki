@@ -20,8 +20,9 @@ brak
 
 ```json
 {
-   "data": ""
+   "data": "",
    "error": ""
 }
+```
 
 **Success** id stworzonego pokoju
