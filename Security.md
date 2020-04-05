@@ -21,7 +21,16 @@ pusty
 
 ## Response: 
 
-pusty
+```json
+{
+   "data" : {
+      "username": "",
+      "id": ""
+   },
+   "error": ""
+}
+```
+
 
 # POST /logout
 
