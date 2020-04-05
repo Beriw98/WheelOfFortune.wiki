@@ -1,4 +1,4 @@
-# /roomList
+# GET /roomList
 
 ## Request
 
