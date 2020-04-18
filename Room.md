@@ -10,19 +10,80 @@ brak
 "Tu będzie json"
 ```
 
-# POST /createRoomOffline
+# POST /createRoom
 
-## Request
-
-brak
-
-## Response
+## Request 
 
 ```json
 {
-   "data": "",
-   "error": ""
+"name": "",
+"maxPeople": "",
+"password": ""
 }
 ```
 
-**Success** id stworzonego pokoju
+## Response
+{
+"id": "",
+"name": "",
+"maxPeople": "",
+"password": "",
+"peopleInRoom": "",
+"adminId": ""
+}
+
+# POST /enterRooom
+
+## Request 
+
+```json
+{
+"roomId": ""
+}
+```
+## Response 
+```json
+{
+"data": "",
+"error": "" 
+}
+```
+***Success*** true
+
+***Error*** false, jeśli już jest max osób 
+
+# GET /room/{id}
+
+## Request 
+
+brak
+
+## Response 
+
+{
+"data":{
+"id": "",
+"name": "",
+"maxPeople": "",
+"password": "",
+"peopleInRoom": "",
+"adminId": ""
+},
+"error": ""
+}
+
+# POST /exitRoom
+
+## Request
+
+pusty
+
+## Response
+{
+"data": true,
+"error": ""
+}
+
+
+
+
