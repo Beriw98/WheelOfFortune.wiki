@@ -23,13 +23,17 @@ brak
 ```
 
 ## Response
+```json
 {
+"data":{
 "id": "",
 "name": "",
 "maxPeople": "",
 "password": "",
 "peopleInRoom": "",
 "adminId": ""
+},
+"error": ""
 }
 
 # POST /enterRooom
@@ -59,7 +63,7 @@ brak
 brak
 
 ## Response 
-
+```json
 {
 "data":{
 "id": "",
@@ -71,6 +75,7 @@ brak
 },
 "error": ""
 }
+```
 
 # POST /exitRoom
 
@@ -79,11 +84,12 @@ brak
 pusty
 
 ## Response
+```json
 {
 "data": true,
 "error": ""
 }
-
+```
 
 
 
