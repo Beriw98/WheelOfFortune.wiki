@@ -26,12 +26,12 @@ brak
 ```json
 {
 "data":{
-"id": "",
-"name": "",
-"maxPeople": "",
-"password": "",
-"peopleInRoom": "",
-"adminId": ""
+   "id": "",
+   "name": "",
+   "maxPeople": "",
+   "password": "",
+   "peopleInRoom": "",
+   "adminId": ""
 },
 "error": ""
 }
@@ -52,9 +52,9 @@ brak
 "error": "" 
 }
 ```
-***Success*** true
+**Success** true
 
-***Error*** false, jeśli już jest max osób 
+**Error** false, jeśli już jest max osób 
 
 # GET /room/{id}
 
@@ -66,12 +66,12 @@ brak
 ```json
 {
 "data":{
-"id": "",
-"name": "",
-"maxPeople": "",
-"password": "",
-"peopleInRoom": "",
-"adminId": ""
+   "id": "",
+   "name": "",
+   "maxPeople": "",
+   "password": "",
+   "peopleInRoom": "",
+   "adminId": ""
 },
 "error": ""
 }
