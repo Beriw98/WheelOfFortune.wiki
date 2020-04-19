@@ -47,4 +47,74 @@ Edytujemy hasło, email
 
 **error**: wiadomość z powodem błędu
 
+# POST /acceptFriendRequest
 
+## Request
+```json
+{
+"friendRequestId": ""
+}
+```
+
+## Response
+```json
+{
+"data": true,
+"error": ""
+}
+```
+
+# POST /removeFriend
+
+## Request
+
+```json
+{
+"friendId": ""
+}
+```
+
+## Resposne 
+
+```json
+{
+"data": true,
+"error": ""
+}
+```
+
+# POST /sendFriendRequest
+
+## Request
+
+```json
+{
+"friendId": ""
+}
+```
+
+## Response
+
+```json
+{
+"data": true,
+"error": ""
+}
+```
+
+# POST /rejectFriendRequest
+
+## Request
+```json
+{
+"friendRequestId": ""
+}
+```
+
+## Response
+```json
+{
+"data": true,
+"error": ""
+}
+```
