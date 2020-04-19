@@ -118,3 +118,43 @@ Edytujemy hasło, email
 "error": ""
 }
 ```
+
+# GET /friendList
+
+# Request 
+
+brak 
+
+# Response
+
+```json
+{
+"data": [
+   {
+      "id": "",
+      "name": ""
+   }
+],
+"error": ""
+}
+```
+
+# GET /friendRequestList
+
+# Request 
+
+brak 
+
+# Response
+
+```json
+{
+"data": [
+   {
+      "id": "",
+      "senderName": ""
+   }
+],
+"error": ""
+}
+```
