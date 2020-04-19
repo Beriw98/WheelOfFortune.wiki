@@ -35,7 +35,7 @@ brak
 },
 "error": ""
 }
-
+```
 # POST /enterRooom
 
 ## Request 
