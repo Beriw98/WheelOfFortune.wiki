@@ -4,6 +4,16 @@
 
 Lista userów w pokoju
 
+xxx
+
+Start gry:
+
+```json
+{
+"word": ""
+}
+```
+
 # /gameInfo/{id}
 
 ## Możliwe opcje:
