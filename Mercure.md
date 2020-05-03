@@ -10,7 +10,14 @@ Start gry:
 
 ```json
 {
-"word": ""
+"word": "",
+"players": [{
+   "userId": "",
+   "name": "",
+   "id": "",
+   "points": ""
+}]
+
 }
 ```
 
@@ -61,3 +68,15 @@ Update punktów
 "points": "Lista graczy z punktami"
 }
 ```
+
+Update ruchu
+
+```json
+{
+"turn": {
+   "userId": "",
+   "name": "",
+   "id": "",
+   "points": ""
+}
+}
