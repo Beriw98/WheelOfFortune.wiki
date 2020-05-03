@@ -16,7 +16,8 @@ Start gry:
    "name": "",
    "id": "",
    "points": ""
-}]
+}],
+"maxPoints": ""
 
 }
 ```
