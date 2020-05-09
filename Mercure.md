@@ -81,3 +81,15 @@ Update ruchu
    "points": ""
 }
 }
+```
+
+# /chat/{id}
+
+Nowa wiadomość
+
+```json
+{
+"sender": "",
+"message": ""
+}
+```
