@@ -91,5 +91,13 @@ pusty
 }
 ```
 
+# POST /room/{id}/sendMessage
 
+## Request 
+
+```json
+{
+"message": ""
+}
+```
 
