@@ -158,3 +158,28 @@ brak
 "error": ""
 }
 ```
+
+# GET /getStats
+
+## Request 
+
+brak
+
+## Response
+
+```json
+{
+"data": {
+   "lastGames": {
+      "today": 0,
+      "yesterday": 0,
+      "twoDaysAgo": 0
+   },
+   "totalGamesCount": 0,
+   "totalPointsCount": 0,
+   "totalGuessedWords": 0,
+   "totalWonGames": 0
+},
+"error": ""
+}
+```
