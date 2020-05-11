@@ -30,10 +30,14 @@ brak
 
 ```json
 {
-   "data": {
+   "data": {"word":{
       "word": "",
       "category": ""
    },
+"players": [],
+"maxPoints": "",
+"turn": {}
+},
    "error": ""
 }
 ```
