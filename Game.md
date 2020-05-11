@@ -101,7 +101,8 @@ brak
 
 ```json
 {
-"guessed": ""
+"guessed": "",
+"playerId": "Tylko jeśli guessed = true"
 }
 ```
 
